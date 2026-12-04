@@ -179,8 +179,8 @@ importers:
         specifier: ^3.19.0
         version: 3.19.0
       ldapts:
-        specifier: ^9.3.1
-        version: 9.3.1
+        specifier: ^9.3.6
+        version: 9.3.6
     devDependencies:
       '@commitlint/cli':
         specifier: ^21.0.2
@@ -1019,8 +1019,8 @@ packages:
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
 
-  ldapts@9.3.1:
-    resolution: {integrity: sha512-MiClSiwcoAuI2I/63N+fotWZvnATkbpRsKzUzhSjqhY9bk6UmMevhZBRjO1GtpX/PbeRpOKs4W9P8Do6284Bqw==}
+  ldapts@9.3.6:
+    resolution: {integrity: sha512-ioiqQpJbirNCI7KOEsJbfV5t84Fi95rpcwZxwRrEUWNWDixKAbB5l8yx1LN70VnnHCNuw4GPbAxSvIOcjfR4og==}
     engines: {node: '>=22'}
 
   levn@0.4.1:
@@ -2208,7 +2208,7 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  ldapts@9.3.1:
+  ldapts@9.3.6:
     dependencies:
       strict-event-emitter-types: 2.0.0
 
